@@ -1,7 +1,24 @@
 {
- "generated": "2026-12-01T15:42:13.019908+00:00",
- "count": 12,
+ "generated": "2026-12-02T13:45:40.595473+00:00",
+ "count": 13,
  "jobs": [
+  {
+   "uid": "smartrecruiters:asos:744000164793670",
+   "title": "Assistant Buyer \u2013 Test & React ADWW (12 Month FTC)",
+   "company": "ASOS",
+   "company_type": "adjacent",
+   "location": "London, England, gb",
+   "url": "https://jobs.smartrecruiters.com/asos/744000164793670",
+   "source": "smartrecruiters",
+   "posted_at": "2026-12-02",
+   "tier": "confirmed",
+   "level_reason": "title says 'assistant'",
+   "is_new": true,
+   "first_seen": "2026-12-02",
+   "days_open": 0,
+   "repost_count": 0,
+   "location_count": 1
+  },
   {
    "uid": "ashby:trainline:b0174860-8a94-4bd3-a307-373eeab586dd",
    "title": "Intern Engineer",
@@ -15,7 +32,7 @@
    "level_reason": "title says 'intern'",
    "is_new": false,
    "first_seen": "2026-11-18",
-   "days_open": 13,
+   "days_open": 14,
    "repost_count": 0,
    "location_count": 1
   },
@@ -32,7 +49,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-11-19",
-   "days_open": 12,
+   "days_open": 13,
    "repost_count": 0,
    "location_count": 1
   },
@@ -49,7 +66,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-11-16",
-   "days_open": 15,
+   "days_open": 16,
    "repost_count": 0,
    "location_count": 1
   },
@@ -66,7 +83,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-11-18",
-   "days_open": 15,
+   "days_open": 16,
    "repost_count": 0,
    "location_count": 1
   },
@@ -83,7 +100,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-10-22",
-   "days_open": 40,
+   "days_open": 41,
    "repost_count": 0,
    "location_count": 1
   },
@@ -100,7 +117,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-10-21",
-   "days_open": 41,
+   "days_open": 42,
    "repost_count": 0,
    "location_count": 1
   },
@@ -117,7 +134,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-10-07",
-   "days_open": 55,
+   "days_open": 56,
    "repost_count": 0,
    "location_count": 1
   },
@@ -134,7 +151,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-10-06",
-   "days_open": 56,
+   "days_open": 57,
    "repost_count": 0,
    "location_count": 3
   },
@@ -151,7 +168,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-09-30",
-   "days_open": 62,
+   "days_open": 63,
    "repost_count": 0,
    "location_count": 1
   },
@@ -168,7 +185,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-09-09",
-   "days_open": 83,
+   "days_open": 84,
    "repost_count": 0,
    "location_count": 1
   },
@@ -185,7 +202,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-09-09",
-   "days_open": 83,
+   "days_open": 84,
    "repost_count": 0,
    "location_count": 3
   },
@@ -202,7 +219,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-09-09",
-   "days_open": 83,
+   "days_open": 84,
    "repost_count": 0,
    "location_count": 1
   }
