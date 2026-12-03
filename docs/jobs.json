@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-02T13:45:40.595473+00:00",
- "count": 13,
+ "generated": "2026-12-03T17:59:39.954167+00:00",
+ "count": 15,
  "jobs": [
   {
    "uid": "smartrecruiters:asos:744000164793670",
@@ -13,9 +13,9 @@
    "posted_at": "2026-12-02",
    "tier": "confirmed",
    "level_reason": "title says 'assistant'",
-   "is_new": true,
+   "is_new": false,
    "first_seen": "2026-12-02",
-   "days_open": 0,
+   "days_open": 1,
    "repost_count": 0,
    "location_count": 1
   },
@@ -32,8 +32,25 @@
    "level_reason": "title says 'intern'",
    "is_new": false,
    "first_seen": "2026-11-18",
-   "days_open": 14,
+   "days_open": 15,
    "repost_count": 0,
+   "location_count": 1
+  },
+  {
+   "uid": "ashby:marshmallow:99c302d4-2772-4e23-bc03-55bfea905f66",
+   "title": "Junior Pricing Data Scientist",
+   "company": "Marshmallow",
+   "company_type": "adjacent",
+   "location": "London",
+   "url": "https://jobs.ashbyhq.com/marshmallow/99c302d4-2772-4e23-bc03-55bfea905f66",
+   "source": "ashby",
+   "posted_at": "2026-12-03",
+   "tier": "confirmed",
+   "level_reason": "title says 'junior'",
+   "is_new": false,
+   "first_seen": "2026-11-02",
+   "days_open": 31,
+   "repost_count": 1,
    "location_count": 1
   },
   {
@@ -49,7 +66,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-11-19",
-   "days_open": 13,
+   "days_open": 14,
    "repost_count": 0,
    "location_count": 1
   },
@@ -66,7 +83,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-11-16",
-   "days_open": 16,
+   "days_open": 17,
    "repost_count": 0,
    "location_count": 1
   },
@@ -83,8 +100,25 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-11-18",
-   "days_open": 16,
+   "days_open": 17,
    "repost_count": 0,
+   "location_count": 1
+  },
+  {
+   "uid": "ashby:marshmallow:086f8b22-5205-43b5-8b2a-75b0ad9fa13e",
+   "title": "Pricing Data Scientist",
+   "company": "Marshmallow",
+   "company_type": "adjacent",
+   "location": "London",
+   "url": "https://jobs.ashbyhq.com/marshmallow/086f8b22-5205-43b5-8b2a-75b0ad9fa13e",
+   "source": "ashby",
+   "posted_at": "2026-12-03",
+   "tier": "possible",
+   "level_reason": "no seniority stated either way",
+   "is_new": false,
+   "first_seen": "2026-10-27",
+   "days_open": 37,
+   "repost_count": 1,
    "location_count": 1
   },
   {
@@ -100,7 +134,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-10-22",
-   "days_open": 41,
+   "days_open": 42,
    "repost_count": 0,
    "location_count": 1
   },
@@ -117,7 +151,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-10-21",
-   "days_open": 42,
+   "days_open": 43,
    "repost_count": 0,
    "location_count": 1
   },
@@ -134,7 +168,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-10-07",
-   "days_open": 56,
+   "days_open": 57,
    "repost_count": 0,
    "location_count": 1
   },
@@ -151,7 +185,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-10-06",
-   "days_open": 57,
+   "days_open": 58,
    "repost_count": 0,
    "location_count": 3
   },
@@ -168,7 +202,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-09-30",
-   "days_open": 63,
+   "days_open": 64,
    "repost_count": 0,
    "location_count": 1
   },
@@ -185,7 +219,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-09-09",
-   "days_open": 84,
+   "days_open": 85,
    "repost_count": 0,
    "location_count": 1
   },
@@ -202,7 +236,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-09-09",
-   "days_open": 84,
+   "days_open": 85,
    "repost_count": 0,
    "location_count": 3
   },
@@ -219,7 +253,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-09-09",
-   "days_open": 84,
+   "days_open": 85,
    "repost_count": 0,
    "location_count": 1
   }
