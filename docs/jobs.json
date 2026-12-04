@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-04T10:11:37.324115+00:00",
- "count": 15,
+ "generated": "2026-12-04T20:39:44.716939+00:00",
+ "count": 17,
  "jobs": [
   {
    "uid": "smartrecruiters:asos:744000165190529",
@@ -13,6 +13,23 @@
    "posted_at": "2026-12-04",
    "tier": "confirmed",
    "level_reason": "title says 'assistant'",
+   "is_new": false,
+   "first_seen": "2026-12-04",
+   "days_open": 0,
+   "repost_count": 0,
+   "location_count": 1
+  },
+  {
+   "uid": "greenhouse:grafanalabs:6280752004",
+   "title": "People Technology Analyst | United Kingdom | Remote",
+   "company": "Grafana Labs",
+   "company_type": "adjacent",
+   "location": "United Kingdom (Remote)",
+   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6280752004",
+   "source": "greenhouse",
+   "posted_at": "2026-12-04",
+   "tier": "confirmed",
+   "level_reason": "asks for only 1 year(s)",
    "is_new": true,
    "first_seen": "2026-12-04",
    "days_open": 0,
@@ -51,6 +68,40 @@
    "first_seen": "2026-11-02",
    "days_open": 32,
    "repost_count": 1,
+   "location_count": 1
+  },
+  {
+   "uid": "smartrecruiters:asos:744000165238114",
+   "title": "Softs Designer - TOPSHOP (6 month FTC)",
+   "company": "ASOS",
+   "company_type": "adjacent",
+   "location": "London, England, gb",
+   "url": "https://jobs.smartrecruiters.com/asos/744000165238114",
+   "source": "smartrecruiters",
+   "posted_at": "2026-12-04",
+   "tier": "possible",
+   "level_reason": "no seniority stated either way",
+   "is_new": true,
+   "first_seen": "2026-12-04",
+   "days_open": 0,
+   "repost_count": 0,
+   "location_count": 1
+  },
+  {
+   "uid": "ashby:trainline:39083534-885a-429a-b051-c685b27047ab",
+   "title": "Data Analyst",
+   "company": "Trainline",
+   "company_type": "adjacent",
+   "location": "London",
+   "url": "https://jobs.ashbyhq.com/trainline/39083534-885a-429a-b051-c685b27047ab",
+   "source": "ashby",
+   "posted_at": "2026-12-04",
+   "tier": "possible",
+   "level_reason": "no seniority stated either way",
+   "is_new": true,
+   "first_seen": "2026-12-04",
+   "days_open": 0,
+   "repost_count": 0,
    "location_count": 1
   },
   {
@@ -188,23 +239,6 @@
    "days_open": 59,
    "repost_count": 0,
    "location_count": 3
-  },
-  {
-   "uid": "ashby:trainline:874365d1-fc59-4e29-a92f-cbc98dc06b63",
-   "title": "Data Analyst",
-   "company": "Trainline",
-   "company_type": "adjacent",
-   "location": "London",
-   "url": "https://jobs.ashbyhq.com/trainline/874365d1-fc59-4e29-a92f-cbc98dc06b63",
-   "source": "ashby",
-   "posted_at": "2026-09-30",
-   "tier": "possible",
-   "level_reason": "no seniority stated either way",
-   "is_new": false,
-   "first_seen": "2026-09-30",
-   "days_open": 65,
-   "repost_count": 0,
-   "location_count": 1
   },
   {
    "uid": "lever:scottlogic:46628ab4-a3ec-45e7-98a4-921cdd57a3ca",

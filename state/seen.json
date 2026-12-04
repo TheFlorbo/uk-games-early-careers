@@ -95,6 +95,12 @@
   "last_seen": "2026-11-19",
   "repost_count": 0
  },
+ "ashby:trainline:39083534-885a-429a-b051-c685b27047ab": {
+  "first_seen": "2026-12-04",
+  "gone_since": null,
+  "last_seen": "2026-12-04",
+  "repost_count": 0
+ },
  "ashby:trainline:3a113ca5-d660-4f02-95e6-befb86fed2cd": {
   "first_seen": "2026-07-28",
   "gone_since": "2026-09-15",
@@ -139,7 +145,7 @@
  },
  "ashby:trainline:874365d1-fc59-4e29-a92f-cbc98dc06b63": {
   "first_seen": "2026-09-30",
-  "gone_since": null,
+  "gone_since": "2026-12-04",
   "last_seen": "2026-12-04",
   "repost_count": 0
  },
@@ -273,6 +279,12 @@
   "first_seen": "2026-08-18",
   "gone_since": "2026-09-17",
   "last_seen": "2026-09-17",
+  "repost_count": 0
+ },
+ "greenhouse:grafanalabs:6280752004": {
+  "first_seen": "2026-12-04",
+  "gone_since": null,
+  "last_seen": "2026-12-04",
   "repost_count": 0
  },
  "greenhouse:monzo:6636147": {
@@ -540,6 +552,12 @@
   "repost_count": 0
  },
  "smartrecruiters:asos:744000165190529": {
+  "first_seen": "2026-12-04",
+  "gone_since": null,
+  "last_seen": "2026-12-04",
+  "repost_count": 0
+ },
+ "smartrecruiters:asos:744000165238114": {
   "first_seen": "2026-12-04",
   "gone_since": null,
   "last_seen": "2026-12-04",
