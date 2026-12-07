@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-07T07:43:02.583861+00:00",
- "count": 17,
+ "generated": "2026-12-07T21:40:51.829861+00:00",
+ "count": 15,
  "jobs": [
   {
    "uid": "smartrecruiters:asos:744000165190529",
@@ -51,23 +51,6 @@
    "first_seen": "2026-11-18",
    "days_open": 19,
    "repost_count": 0,
-   "location_count": 1
-  },
-  {
-   "uid": "ashby:marshmallow:99c302d4-2772-4e23-bc03-55bfea905f66",
-   "title": "Junior Pricing Data Scientist",
-   "company": "Marshmallow",
-   "company_type": "adjacent",
-   "location": "London",
-   "url": "https://jobs.ashbyhq.com/marshmallow/99c302d4-2772-4e23-bc03-55bfea905f66",
-   "source": "ashby",
-   "posted_at": "2026-12-03",
-   "tier": "confirmed",
-   "level_reason": "title says 'junior'",
-   "is_new": false,
-   "first_seen": "2026-11-02",
-   "days_open": 35,
-   "repost_count": 1,
    "location_count": 1
   },
   {
@@ -153,23 +136,6 @@
    "first_seen": "2026-11-18",
    "days_open": 21,
    "repost_count": 0,
-   "location_count": 1
-  },
-  {
-   "uid": "ashby:marshmallow:086f8b22-5205-43b5-8b2a-75b0ad9fa13e",
-   "title": "Pricing Data Scientist",
-   "company": "Marshmallow",
-   "company_type": "adjacent",
-   "location": "London",
-   "url": "https://jobs.ashbyhq.com/marshmallow/086f8b22-5205-43b5-8b2a-75b0ad9fa13e",
-   "source": "ashby",
-   "posted_at": "2026-12-03",
-   "tier": "possible",
-   "level_reason": "no seniority stated either way",
-   "is_new": false,
-   "first_seen": "2026-10-27",
-   "days_open": 41,
-   "repost_count": 1,
    "location_count": 1
   },
   {
