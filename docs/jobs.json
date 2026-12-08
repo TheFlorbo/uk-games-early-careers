@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T21:40:51.829861+00:00",
+ "generated": "2026-12-08T10:42:50.149906+00:00",
  "count": 15,
  "jobs": [
   {
@@ -15,7 +15,7 @@
    "level_reason": "title says 'assistant'",
    "is_new": false,
    "first_seen": "2026-12-04",
-   "days_open": 3,
+   "days_open": 4,
    "repost_count": 0,
    "location_count": 1
   },
@@ -32,7 +32,7 @@
    "level_reason": "asks for only 1 year(s)",
    "is_new": false,
    "first_seen": "2026-12-04",
-   "days_open": 3,
+   "days_open": 4,
    "repost_count": 0,
    "location_count": 1
   },
@@ -49,9 +49,26 @@
    "level_reason": "title says 'intern'",
    "is_new": false,
    "first_seen": "2026-11-18",
-   "days_open": 19,
+   "days_open": 20,
    "repost_count": 0,
    "location_count": 1
+  },
+  {
+   "uid": "lever:scottlogic:32b623a4-6ab7-4d00-b47b-700a50ed0758",
+   "title": "Developer",
+   "company": "Scott Logic",
+   "company_type": "adjacent",
+   "location": "Bristol \u00b7 Edinburgh \u00b7 Newcastle",
+   "url": "https://jobs.lever.co/scottlogic/32b623a4-6ab7-4d00-b47b-700a50ed0758",
+   "source": "lever",
+   "posted_at": "2026-12-08",
+   "tier": "possible",
+   "level_reason": "no seniority stated either way",
+   "is_new": true,
+   "first_seen": "2026-12-08",
+   "days_open": 0,
+   "repost_count": 0,
+   "location_count": 3
   },
   {
    "uid": "smartrecruiters:asos:744000165238114",
@@ -66,7 +83,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-12-04",
-   "days_open": 3,
+   "days_open": 4,
    "repost_count": 0,
    "location_count": 1
   },
@@ -83,7 +100,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-12-04",
-   "days_open": 3,
+   "days_open": 4,
    "repost_count": 0,
    "location_count": 1
   },
@@ -100,7 +117,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-11-19",
-   "days_open": 18,
+   "days_open": 19,
    "repost_count": 0,
    "location_count": 1
   },
@@ -117,7 +134,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-11-16",
-   "days_open": 21,
+   "days_open": 22,
    "repost_count": 0,
    "location_count": 1
   },
@@ -134,7 +151,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-11-18",
-   "days_open": 21,
+   "days_open": 22,
    "repost_count": 0,
    "location_count": 1
   },
@@ -151,7 +168,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-10-22",
-   "days_open": 46,
+   "days_open": 47,
    "repost_count": 0,
    "location_count": 1
   },
@@ -168,24 +185,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-10-21",
-   "days_open": 47,
-   "repost_count": 0,
-   "location_count": 1
-  },
-  {
-   "uid": "ashby:trainline:23fb0d68-f4fe-487d-86d0-093650405932",
-   "title": "Android Engineer",
-   "company": "Trainline",
-   "company_type": "adjacent",
-   "location": "London",
-   "url": "https://jobs.ashbyhq.com/trainline/23fb0d68-f4fe-487d-86d0-093650405932",
-   "source": "ashby",
-   "posted_at": "2026-10-07",
-   "tier": "possible",
-   "level_reason": "no seniority stated either way",
-   "is_new": false,
-   "first_seen": "2026-10-07",
-   "days_open": 61,
+   "days_open": 48,
    "repost_count": 0,
    "location_count": 1
   },
@@ -202,7 +202,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-10-06",
-   "days_open": 62,
+   "days_open": 63,
    "repost_count": 0,
    "location_count": 3
   },
@@ -219,7 +219,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-09-09",
-   "days_open": 89,
+   "days_open": 90,
    "repost_count": 0,
    "location_count": 1
   },
@@ -236,7 +236,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-09-09",
-   "days_open": 89,
+   "days_open": 90,
    "repost_count": 0,
    "location_count": 3
   },
@@ -253,7 +253,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-09-09",
-   "days_open": 89,
+   "days_open": 90,
    "repost_count": 0,
    "location_count": 1
   }
