@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-08T23:26:27.362320+00:00",
- "count": 15,
+ "generated": "2026-12-09T10:56:53.649844+00:00",
+ "count": 12,
  "jobs": [
   {
    "uid": "smartrecruiters:asos:744000165190529",
@@ -15,7 +15,7 @@
    "level_reason": "title says 'assistant'",
    "is_new": false,
    "first_seen": "2026-12-04",
-   "days_open": 4,
+   "days_open": 5,
    "repost_count": 0,
    "location_count": 1
   },
@@ -32,7 +32,7 @@
    "level_reason": "asks for only 1 year(s)",
    "is_new": false,
    "first_seen": "2026-12-04",
-   "days_open": 4,
+   "days_open": 5,
    "repost_count": 0,
    "location_count": 1
   },
@@ -49,7 +49,7 @@
    "level_reason": "title says 'intern'",
    "is_new": false,
    "first_seen": "2026-11-18",
-   "days_open": 20,
+   "days_open": 21,
    "repost_count": 0,
    "location_count": 1
   },
@@ -66,7 +66,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-12-08",
-   "days_open": 0,
+   "days_open": 1,
    "repost_count": 0,
    "location_count": 3
   },
@@ -83,7 +83,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-12-04",
-   "days_open": 4,
+   "days_open": 5,
    "repost_count": 0,
    "location_count": 1
   },
@@ -100,7 +100,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-12-04",
-   "days_open": 4,
+   "days_open": 5,
    "repost_count": 0,
    "location_count": 1
   },
@@ -117,7 +117,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-11-19",
-   "days_open": 19,
+   "days_open": 20,
    "repost_count": 0,
    "location_count": 1
   },
@@ -134,7 +134,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-11-16",
-   "days_open": 22,
+   "days_open": 23,
    "repost_count": 0,
    "location_count": 1
   },
@@ -151,7 +151,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-11-18",
-   "days_open": 22,
+   "days_open": 23,
    "repost_count": 0,
    "location_count": 1
   },
@@ -168,7 +168,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-10-22",
-   "days_open": 47,
+   "days_open": 48,
    "repost_count": 0,
    "location_count": 1
   },
@@ -185,7 +185,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-10-21",
-   "days_open": 48,
+   "days_open": 49,
    "repost_count": 0,
    "location_count": 1
   },
@@ -202,60 +202,9 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-10-06",
-   "days_open": 63,
+   "days_open": 64,
    "repost_count": 0,
    "location_count": 3
-  },
-  {
-   "uid": "lever:scottlogic:46628ab4-a3ec-45e7-98a4-921cdd57a3ca",
-   "title": "Data Engineer",
-   "company": "Scott Logic",
-   "company_type": "adjacent",
-   "location": "Bristol",
-   "url": "https://jobs.lever.co/scottlogic/46628ab4-a3ec-45e7-98a4-921cdd57a3ca",
-   "source": "lever",
-   "posted_at": "2026-09-09",
-   "tier": "possible",
-   "level_reason": "no seniority stated either way",
-   "is_new": false,
-   "first_seen": "2026-09-09",
-   "days_open": 90,
-   "repost_count": 0,
-   "location_count": 1
-  },
-  {
-   "uid": "workable:starling-bank:4A1A00B7C8",
-   "title": "Android Engineer - Engine by Starling",
-   "company": "Starling Bank",
-   "company_type": "adjacent",
-   "location": "London, England, United Kingdom \u00b7 Manchester, England, United Kingdom \u00b7 Southampton, England, United Kingdom",
-   "url": "https://apply.workable.com/j/4A1A00B7C8",
-   "source": "workable",
-   "posted_at": "2026-09-22",
-   "tier": "possible",
-   "level_reason": "no seniority stated either way",
-   "is_new": false,
-   "first_seen": "2026-09-09",
-   "days_open": 90,
-   "repost_count": 0,
-   "location_count": 3
-  },
-  {
-   "uid": "workable:starling-bank:0A13F0BEE0",
-   "title": "iOS Engineer - Engine by Starling",
-   "company": "Starling Bank",
-   "company_type": "adjacent",
-   "location": "London, England, United Kingdom",
-   "url": "https://apply.workable.com/j/0A13F0BEE0",
-   "source": "workable",
-   "posted_at": "2026-09-09",
-   "tier": "possible",
-   "level_reason": "no seniority stated either way",
-   "is_new": false,
-   "first_seen": "2026-09-09",
-   "days_open": 90,
-   "repost_count": 0,
-   "location_count": 1
   }
  ]
 }
