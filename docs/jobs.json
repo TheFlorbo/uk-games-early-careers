@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T05:42:12.130408+00:00",
+ "generated": "2026-12-12T23:55:46.288603+00:00",
  "count": 13,
  "jobs": [
   {
@@ -13,7 +13,7 @@
    "posted_at": "2026-12-11",
    "tier": "confirmed",
    "level_reason": "title says 'assistant'",
-   "is_new": true,
+   "is_new": false,
    "first_seen": "2026-12-11",
    "days_open": 1,
    "repost_count": 0,
