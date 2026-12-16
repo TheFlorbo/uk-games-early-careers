@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T03:37:50.697312+00:00",
- "count": 13,
+ "generated": "2026-12-16T15:15:13.964702+00:00",
+ "count": 11,
  "jobs": [
   {
    "uid": "smartrecruiters:asos:744000166645329",
@@ -118,40 +118,6 @@
    "is_new": false,
    "first_seen": "2026-12-04",
    "days_open": 12,
-   "repost_count": 0,
-   "location_count": 1
-  },
-  {
-   "uid": "ashby:trainline:ce9b7323-8411-430e-8d9c-c713f63f27cb",
-   "title": "UX Content Designer",
-   "company": "Trainline",
-   "company_type": "adjacent",
-   "location": "London",
-   "url": "https://jobs.ashbyhq.com/trainline/ce9b7323-8411-430e-8d9c-c713f63f27cb",
-   "source": "ashby",
-   "posted_at": "2026-11-19",
-   "tier": "possible",
-   "level_reason": "no seniority stated either way",
-   "is_new": false,
-   "first_seen": "2026-11-19",
-   "days_open": 27,
-   "repost_count": 0,
-   "location_count": 1
-  },
-  {
-   "uid": "smartrecruiters:asos:744000161811104",
-   "title": "Designer - Formal Wovens (Test and React)",
-   "company": "ASOS",
-   "company_type": "adjacent",
-   "location": "London, England, gb",
-   "url": "https://jobs.smartrecruiters.com/asos/744000161811104",
-   "source": "smartrecruiters",
-   "posted_at": "2026-11-16",
-   "tier": "possible",
-   "level_reason": "no seniority stated either way",
-   "is_new": false,
-   "first_seen": "2026-11-16",
-   "days_open": 30,
    "repost_count": 0,
    "location_count": 1
   },
