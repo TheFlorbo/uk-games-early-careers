@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T14:59:33.855496+00:00",
+ "generated": "2026-12-17T20:26:39.357204+00:00",
  "count": 12,
  "jobs": [
   {
@@ -81,7 +81,7 @@
    "posted_at": "2026-12-17",
    "tier": "possible",
    "level_reason": "no seniority stated either way",
-   "is_new": true,
+   "is_new": false,
    "first_seen": "2026-12-17",
    "days_open": 0,
    "repost_count": 0,
