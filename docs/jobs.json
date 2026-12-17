@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-17T05:32:45.190223+00:00",
- "count": 11,
+ "generated": "2026-12-17T14:59:33.855496+00:00",
+ "count": 12,
  "jobs": [
   {
    "uid": "smartrecruiters:asos:744000166645329",
@@ -67,6 +67,23 @@
    "is_new": false,
    "first_seen": "2026-11-18",
    "days_open": 29,
+   "repost_count": 0,
+   "location_count": 1
+  },
+  {
+   "uid": "smartrecruiters:asos:744000167657350",
+   "title": "Business Planning Analyst - Partner Fulfils",
+   "company": "ASOS",
+   "company_type": "adjacent",
+   "location": "London, England, gb",
+   "url": "https://jobs.smartrecruiters.com/asos/744000167657350",
+   "source": "smartrecruiters",
+   "posted_at": "2026-12-17",
+   "tier": "possible",
+   "level_reason": "no seniority stated either way",
+   "is_new": true,
+   "first_seen": "2026-12-17",
+   "days_open": 0,
    "repost_count": 0,
    "location_count": 1
   },
