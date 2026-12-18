@@ -1,7 +1,24 @@
 {
- "generated": "2026-12-18T04:57:35.570624+00:00",
- "count": 12,
+ "generated": "2026-12-18T14:51:34.869690+00:00",
+ "count": 13,
  "jobs": [
+  {
+   "uid": "smartrecruiters:asos:744000167851471",
+   "title": "Assistant Designer - Collusion",
+   "company": "ASOS",
+   "company_type": "adjacent",
+   "location": "London, England, gb",
+   "url": "https://jobs.smartrecruiters.com/asos/744000167851471",
+   "source": "smartrecruiters",
+   "posted_at": "2026-12-18",
+   "tier": "confirmed",
+   "level_reason": "title says 'assistant'",
+   "is_new": true,
+   "first_seen": "2026-12-18",
+   "days_open": 0,
+   "repost_count": 0,
+   "location_count": 1
+  },
   {
    "uid": "smartrecruiters:asos:744000166645329",
    "title": "Entry Assistant Designer - Topshop",
