@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-18T20:26:32.228518+00:00",
- "count": 13,
+ "generated": "2026-12-19T04:50:50.030728+00:00",
+ "count": 12,
  "jobs": [
   {
    "uid": "smartrecruiters:asos:744000167851471",
@@ -15,7 +15,7 @@
    "level_reason": "title says 'assistant'",
    "is_new": false,
    "first_seen": "2026-12-18",
-   "days_open": 0,
+   "days_open": 1,
    "repost_count": 0,
    "location_count": 1
   },
@@ -32,7 +32,7 @@
    "level_reason": "title says 'assistant'",
    "is_new": false,
    "first_seen": "2026-12-11",
-   "days_open": 7,
+   "days_open": 8,
    "repost_count": 0,
    "location_count": 1
   },
@@ -49,7 +49,7 @@
    "level_reason": "title says 'assistant'",
    "is_new": false,
    "first_seen": "2026-12-04",
-   "days_open": 14,
+   "days_open": 15,
    "repost_count": 0,
    "location_count": 1
   },
@@ -66,24 +66,7 @@
    "level_reason": "asks for only 1 year(s)",
    "is_new": false,
    "first_seen": "2026-12-04",
-   "days_open": 14,
-   "repost_count": 0,
-   "location_count": 1
-  },
-  {
-   "uid": "ashby:trainline:b0174860-8a94-4bd3-a307-373eeab586dd",
-   "title": "Intern Engineer",
-   "company": "Trainline",
-   "company_type": "adjacent",
-   "location": "London",
-   "url": "https://jobs.ashbyhq.com/trainline/b0174860-8a94-4bd3-a307-373eeab586dd",
-   "source": "ashby",
-   "posted_at": "2026-11-18",
-   "tier": "confirmed",
-   "level_reason": "title says 'intern'",
-   "is_new": false,
-   "first_seen": "2026-11-18",
-   "days_open": 30,
+   "days_open": 15,
    "repost_count": 0,
    "location_count": 1
   },
@@ -100,7 +83,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-12-17",
-   "days_open": 1,
+   "days_open": 2,
    "repost_count": 0,
    "location_count": 1
   },
@@ -117,7 +100,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-12-08",
-   "days_open": 10,
+   "days_open": 11,
    "repost_count": 0,
    "location_count": 3
   },
@@ -134,7 +117,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-12-04",
-   "days_open": 14,
+   "days_open": 15,
    "repost_count": 0,
    "location_count": 1
   },
@@ -151,7 +134,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-12-04",
-   "days_open": 14,
+   "days_open": 15,
    "repost_count": 0,
    "location_count": 1
   },
@@ -168,7 +151,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-11-18",
-   "days_open": 32,
+   "days_open": 33,
    "repost_count": 0,
    "location_count": 1
   },
@@ -185,7 +168,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-10-22",
-   "days_open": 57,
+   "days_open": 58,
    "repost_count": 0,
    "location_count": 1
   },
@@ -202,7 +185,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-10-21",
-   "days_open": 58,
+   "days_open": 59,
    "repost_count": 0,
    "location_count": 1
   },
@@ -219,7 +202,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-10-06",
-   "days_open": 73,
+   "days_open": 74,
    "repost_count": 0,
    "location_count": 3
   }
