@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T00:07:57.443360+00:00",
- "count": 11,
+ "generated": "2026-12-24T11:19:16.087839+00:00",
+ "count": 10,
  "jobs": [
   {
    "uid": "smartrecruiters:asos:744000167851471",
@@ -33,23 +33,6 @@
    "is_new": false,
    "first_seen": "2026-12-11",
    "days_open": 13,
-   "repost_count": 0,
-   "location_count": 1
-  },
-  {
-   "uid": "smartrecruiters:asos:744000165190529",
-   "title": "Knitwear Assistant Buyer \u2013 Test & React ADWW (12 Month FTC)",
-   "company": "ASOS",
-   "company_type": "adjacent",
-   "location": "London, England, gb",
-   "url": "https://jobs.smartrecruiters.com/asos/744000165190529",
-   "source": "smartrecruiters",
-   "posted_at": "2026-12-04",
-   "tier": "confirmed",
-   "level_reason": "title says 'assistant'",
-   "is_new": false,
-   "first_seen": "2026-12-04",
-   "days_open": 20,
    "repost_count": 0,
    "location_count": 1
   },
