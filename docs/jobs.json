@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T18:36:41.882056+00:00",
+ "generated": "2026-12-25T00:01:35.986358+00:00",
  "count": 10,
  "jobs": [
   {
@@ -15,7 +15,7 @@
    "level_reason": "title says 'assistant'",
    "is_new": false,
    "first_seen": "2026-12-18",
-   "days_open": 6,
+   "days_open": 7,
    "repost_count": 0,
    "location_count": 1
   },
@@ -32,7 +32,7 @@
    "level_reason": "title says 'assistant'",
    "is_new": false,
    "first_seen": "2026-12-11",
-   "days_open": 13,
+   "days_open": 14,
    "repost_count": 0,
    "location_count": 1
   },
@@ -49,7 +49,7 @@
    "level_reason": "asks for only 1 year(s)",
    "is_new": false,
    "first_seen": "2026-12-04",
-   "days_open": 20,
+   "days_open": 21,
    "repost_count": 0,
    "location_count": 1
   },
@@ -66,7 +66,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-12-17",
-   "days_open": 7,
+   "days_open": 8,
    "repost_count": 0,
    "location_count": 1
   },
@@ -83,7 +83,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-12-08",
-   "days_open": 16,
+   "days_open": 17,
    "repost_count": 0,
    "location_count": 3
   },
@@ -100,7 +100,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-12-04",
-   "days_open": 20,
+   "days_open": 21,
    "repost_count": 0,
    "location_count": 1
   },
@@ -117,7 +117,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-12-04",
-   "days_open": 20,
+   "days_open": 21,
    "repost_count": 0,
    "location_count": 1
   },
@@ -134,7 +134,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-11-18",
-   "days_open": 38,
+   "days_open": 39,
    "repost_count": 0,
    "location_count": 1
   },
@@ -151,7 +151,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-10-22",
-   "days_open": 63,
+   "days_open": 64,
    "repost_count": 0,
    "location_count": 1
   },
@@ -168,7 +168,7 @@
    "level_reason": "no seniority stated either way",
    "is_new": false,
    "first_seen": "2026-10-06",
-   "days_open": 79,
+   "days_open": 80,
    "repost_count": 0,
    "location_count": 3
   }
